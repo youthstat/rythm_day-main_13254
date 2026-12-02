@@ -1,0 +1,32 @@
+{
+  "_readme": "ЄДИНИЙ файл налаштувань. Усе, що тут, потрапляє у публічний JS сайту.",
+  "app": {
+    "name": "Ритм Дня",
+    "timezone": "Europe/Kyiv",
+    "defaultLevel": "B2",
+    "targetLevelLabel": "B2 → C1"
+  },
+  "auth": {
+    "passcode": "1234",
+    "developerPasscode": "1234"
+  },
+  "firebase": {
+    "enabled": true,
+    "apiKey": "AIzaSyBqIzZYX7od2ppZrNMrzMwJ_-pgiyMNaMY",
+    "authDomain": "rytm-2d657.firebaseapp.com",
+    "projectId": "rytm-2d657",
+    "storageBucket": "rytm-2d657.firebasestorage.app",
+    "messagingSenderId": "1070941386951",
+    "appId": "1:1070941386951:web:7d481d4d2a55919de0a6e2",
+    "measurementId": "G-1RSK75TX6X",
+    "firestoreDatabaseId": "(default)"
+  },
+  "owner": {
+    "email": "owner@rythm-day.app",
+    "password": "ЗМІНИ-МЕНЕ-на-свій-пароль-мін-6-символів"
+  },
+  "push": {
+    "_readme": "Публічний VAPID-ключ для push-сповіщень (приватний ключ — лише в GitHub Secrets). Генерація: npx web-push generate-vapid-keys",
+    "vapidPublicKey": ""
+  }
+}

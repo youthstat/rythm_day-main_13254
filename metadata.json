@@ -1,0 +1,6 @@
+{
+  "name": "Ритм Дня — Щоденне навчання",
+  "description": "Персональний застосунок щоденного навчання: англійська мова з FSRS та ШІ-репетитором, йога, читання та сценарна майстерність.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
